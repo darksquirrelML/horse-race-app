@@ -102,13 +102,13 @@ with tab_today:
         st.markdown("---")
 
         # --- CSV Download ---
-        csv = daily_race_df.to_csv(index=False)
-        st.download_button(
-            label="📥 Download Filtered Race CSV",
-            data=csv,
-            file_name=f"race_{selected_race}.csv",
-            mime="text/csv"
-        )
+#         csv = daily_race_df.to_csv(index=False)
+#         st.download_button(
+#             label="📥 Download Filtered Race CSV",
+#             data=csv,
+#             file_name=f"race_{selected_race}.csv",
+#             mime="text/csv"
+#         )
 #######################################################################################################################
         # --- Overlayed Charts per Horse/Jockey ---
         st.subheader("📊 Probability vs Historical Top 3 per Year")
