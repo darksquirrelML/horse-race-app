@@ -244,5 +244,9 @@ with tab_history:
     st.dataframe(hist_filtered.head(200))
 
 
+st.markdown("""
+---
+**Disclaimer:** This app is for informational and entertainment purposes only. No guarantee of accuracy is provided, and we are not responsible for any decisions made using this data.
+""")
 
 
